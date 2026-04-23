@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "191225402244",
+    "project_id": "health-planner-34432",
+    "storage_bucket": "health-planner-34432.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191225402244:android:a7058a3fdde668b93483d1",
+        "android_client_info": {
+          "package_name": "com.example.health_planner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_5QnOKpjv3yAFbB6Tx4TtXegjiEx-ZNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
